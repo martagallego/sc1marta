@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fondo="lightblue"
+fondo=$(cat colores.txt)
 cat > web/index.html << EOF
 <!DOCTYPE html>
 <html>
